@@ -2,3 +2,6 @@ Lien google doc : https://docs.google.com/document/d/1VLUEnxm1ME2IbvFcW3kEMZzYOu
 
 Liens docs singleton :
   - https://refactoring.guru/design-patterns/singleton
+
+Liens docs global : 
+  - https://cdn.bookey.app/files/pdf/book/fr/design-patterns-%E2%80%93-catalogue-de-mod%C3%A8les-de-conception-r%C3%A9utilisables.pdf
