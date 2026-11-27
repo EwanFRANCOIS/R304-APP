@@ -2,6 +2,8 @@
 
 ## Contributeurs
 
-<a href="https://github.com">
-  <img src="https://contrib.rocks" />
-</a>
+- Ewan FRANCOIS
+- Nina MATIC CHARBIT
+- Jimmy LEFEBVRE
+- Lena FOUGERON
+- Tristan BAYEUX
