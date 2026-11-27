@@ -1,1 +1,4 @@
-https://refactoring.guru/design-patterns/singleton
+Lien google doc : https://docs.google.com/document/d/1VLUEnxm1ME2IbvFcW3kEMZzYOuCOa97xzYcjRL7rINA/edit?usp=sharing
+
+Liens docs singleton :
+  - https://refactoring.guru/design-patterns/singleton
